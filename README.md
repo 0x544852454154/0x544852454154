@@ -1,46 +1,29 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:27204A&amp;height=190&amp;text=LIMIT&amp;fontSize=92&amp;fontColor=F5F3FF&amp;fontAlignY=52"
-    alt="LIMIT"
-    width="100%"
-  />
-</p>
+```text
+limit@github:~$ whoami
 
-<h1 align="center">Hey, I’m LIMIT.</h1>
+██        ██████  ██      ██  ██████  ██████████
+██          ██    ████  ████    ██        ██
+██          ██    ██  ██  ██    ██        ██
+██          ██    ██      ██    ██        ██
+████████  ██████  ██      ██  ██████      ██
 
-<p align="center">
-  I build for the web and write scripts for the repetitive stuff.
-</p>
+web development / scripts / automation
+```
 
-<p align="center">
-  <strong>Open for coding commissions &amp; collaborations</strong>
-</p>
+![Status: Available](https://img.shields.io/badge/STATUS-AVAILABLE-C7FF4F?style=flat-square&labelColor=181C21)
 
-## Work with me
+**Open for coding commissions & collaborations.**
+
+### Work with me
 
 - **Web projects** — Landing pages, interactive interfaces, and small web apps.
-- **Tools & automation** — Scripts and utilities that take repetitive work off your plate.
-- **Collaborations** — Have a rough idea or a repo in progress? I’m up for building together.
+- **Scripts & automation** — Tools for the tasks you’re tired of doing by hand.
+- **Collaborations** — Have a repo or a rough idea? Send it over and tell me where you’d like me to jump in.
 
-For commissions, send a short brief with what you want built, your timeline, and your budget. For collaborations, share the idea or repo and where you’d like me to jump in.
+For commissions, tell me what you want to build, when you need it, and your budget.
 
-<!-- Add your preferred contact link here, such as a Discord profile or an email link. -->
+<!-- Add your Discord handle or preferred contact link here. -->
 
-## Toolkit
+### Toolkit
 
-| Area | Tools |
-| --- | --- |
-| **Web** | JavaScript · TypeScript · HTML · CSS |
-| **Scripts & tooling** | Node.js · Python |
-| **Editor** | VS Code |
-
-## On rotation
-
-<a href="https://open.spotify.com/user/31ausbm57s35gosdm5lqi6sapfv4">
-  <img
-    src="https://spotify-recently-played-readme.vercel.app/api?user=31ausbm57s35gosdm5lqi6sapfv4&amp;count=2"
-    alt="LIMIT’s two most recently played tracks on Spotify"
-  />
-</a>
-
-[Find me on Spotify ↗](https://open.spotify.com/user/31ausbm57s35gosdm5lqi6sapfv4)
+![JavaScript, TypeScript, HTML, CSS, Node.js, Python, and VS Code](https://skillicons.dev/icons?i=js,ts,html,css,nodejs,py,vscode&theme=dark&perline=7)
