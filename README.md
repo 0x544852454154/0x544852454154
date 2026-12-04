@@ -1,49 +1,36 @@
-<h2 data-importer="text" align="left">caliberdx</h2>
+<h1 align="center">ＬＩＭＩＴ</h1>
 
-###
+<p align="center">
+  <img src="https://media.giphy.com/media/9gMVPuOKoOxGpbxCm7/giphy.gif" height="200" alt="LIMIT's animated profile banner" />
+</p>
 
-<p data-importer="text" align="left">masyadong pogi para sa lupang kinatatayuan</p>
+<p align="center">
+  <em>masyadong pogi para sa lupang kinatatayuan.</em>
+</p>
 
-###
+---
 
-<img data-importer="image" align="right" height="125" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdTNiZTZveGF0d2dyZzI4emdzempuaXpvNm02OW15YXJjNGNkMDljbyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/9gMVPuOKoOxGpbxCm7/giphy.gif"  />
+<h3 align="center">Tech stack</h3>
 
-###
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="34" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="34" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="34" alt="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="34" alt="CSS3" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="34" alt="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="34" alt="VS Code" />
+</p>
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+<h3 align="center">On rotation</h3>
 
-###
-
-<div data-importer="socials" align="left">
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-</div>
-
-###
-
-<div data-importer="music" align="center">
+<p align="center">
   <a href="https://open.spotify.com/user/31ctaiop3p6jv6wgtq7oijgvsiku">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31ctaiop3p6jv6wgtq7oijgvsiku&count=2" alt="Spotify recently played"  />
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31ctaiop3p6jv6wgtq7oijgvsiku&amp;count=2" alt="Recently played on Spotify" />
   </a>
-</div>
+</p>
 
-###
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=dxontop.dxontop&"  />
-</div>
-
-###
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" height="24" alt="Discord" />&nbsp;
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=dxontop.dxontop" height="24" alt="Profile views" />
+</p>
