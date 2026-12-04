@@ -1,39 +1,36 @@
-```text
-limit@github:~$ whoami
+Open for commissions and collabs, so send me what you want built, your deadline and your budget.
 
-      ..    .                           .         s    
-x .d88"    @88>                        @88>      :8    
- 5888R     %8P      ..    .     :      %8P      .88    
- '888R      .     .888: x888  x888.     .      :888ooo 
-  888R    .@88u  ~`8888~'888X`?888f`  .@88u  -*8888888 
-  888R   ''888E`   X888  888X '888>  ''888E`   8888    
-  888R     888E    X888  888X '888>    888E    8888    
-  888R     888E    X888  888X '888>    888E    8888    
-  888R     888E    X888  888X '888>    888E   .8888Lu= 
- .888B .   888&   "*88%""*88" '888!`   888&   ^%888*   
- ^*888%    R888"    `~    "    `"`     R888"    'Y"    
-   "%       ""                          ""             
-                                                       
-                                                       
-                                                       
+![Status](https://img.shields.io/badge/STATUS-AVAILABLE-C7FF4F?style=flat-square&labelColor=181C21)
+![Commissions](https://img.shields.io/badge/COMMISSIONS-OPEN-C7FF4F?style=flat-square&labelColor=181C21)
+![Collabs](https://img.shields.io/badge/COLLABS-WELCOME-C7FF4F?style=flat-square&labelColor=181C21)
+![Location](https://img.shields.io/badge/BASED%20IN-CEBU%2C%20PH-C7FF4F?style=flat-square&labelColor=181C21)
+![Timezone](https://img.shields.io/badge/TIMEZONE-UTC%2B8-C7FF4F?style=flat-square&labelColor=181C21)
 
-web development / scripts / automation
-```
+![Web](https://img.shields.io/badge/WEB-PROJECTS-181C21?style=flat-square&labelColor=C7FF4F)
+![Scripts](https://img.shields.io/badge/SCRIPTS-%26%20TOOLS-181C21?style=flat-square&labelColor=C7FF4F)
+![Automation](https://img.shields.io/badge/AUTOMATION-BOTS-181C21?style=flat-square&labelColor=C7FF4F)
+![Discord Bots](https://img.shields.io/badge/DISCORD-BOTS-181C21?style=flat-square&labelColor=C7FF4F)
+![Security](https://img.shields.io/badge/SECURITY-BUG%20HUNTING-181C21?style=flat-square&labelColor=C7FF4F)
+![Games](https://img.shields.io/badge/GAMES-ROBLOX%20%2F%20WEB-181C21?style=flat-square&labelColor=C7FF4F)
 
-![Status: Available](https://img.shields.io/badge/STATUS-AVAILABLE-C7FF4F?style=flat-square&labelColor=181C21)
+![JavaScript](https://img.shields.io/badge/JavaScript-181C21?style=flat-square&logo=javascript&logoColor=C7FF4F)
+![TypeScript](https://img.shields.io/badge/TypeScript-181C21?style=flat-square&logo=typescript&logoColor=C7FF4F)
+![HTML](https://img.shields.io/badge/HTML-181C21?style=flat-square&logo=html5&logoColor=C7FF4F)
+![CSS](https://img.shields.io/badge/CSS-181C21?style=flat-square&logo=css3&logoColor=C7FF4F)
+![Node.js](https://img.shields.io/badge/Node.js-181C21?style=flat-square&logo=nodedotjs&logoColor=C7FF4F)
+![Python](https://img.shields.io/badge/Python-181C21?style=flat-square&logo=python&logoColor=C7FF4F)
+![Lua](https://img.shields.io/badge/Lua-181C21?style=flat-square&logo=lua&logoColor=C7FF4F)
+![React](https://img.shields.io/badge/React-181C21?style=flat-square&logo=react&logoColor=C7FF4F)
+![Flask](https://img.shields.io/badge/Flask-181C21?style=flat-square&logo=flask&logoColor=C7FF4F)
+![discord.js](https://img.shields.io/badge/discord.js-181C21?style=flat-square&logo=discord&logoColor=C7FF4F)
+![discord.py](https://img.shields.io/badge/discord.py-181C21?style=flat-square&logo=python&logoColor=C7FF4F)
+![SQLite](https://img.shields.io/badge/SQLite-181C21?style=flat-square&logo=sqlite&logoColor=C7FF4F)
 
-**Open for coding commissions & collaborations.**
+![VS Code](https://img.shields.io/badge/VS%20Code-181C21?style=flat-square&logo=visualstudiocode&logoColor=C7FF4F)
+![Git](https://img.shields.io/badge/Git-181C21?style=flat-square&logo=git&logoColor=C7FF4F)
+![GitHub](https://img.shields.io/badge/GitHub-181C21?style=flat-square&logo=github&logoColor=C7FF4F)
+![Linux](https://img.shields.io/badge/Linux-181C21?style=flat-square&logo=linux&logoColor=C7FF4F)
+![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-181C21?style=flat-square&logo=roblox&logoColor=C7FF4F)
 
-### Work with me
-
-- **Web projects** — Landing pages, interactive interfaces, and small web apps.
-- **Scripts & automation** — Tools for the tasks you’re tired of doing by hand.
-- **Collaborations** — Have a repo or a rough idea? Send it over and tell me where you’d like me to jump in.
-
-For commissions, tell me what you want to build, when you need it, and your budget.
-
-<!-- Add your Discord handle or preferred contact link here. -->
-
-### Toolkit
-
-![JavaScript, TypeScript, HTML, CSS, Node.js, Python, and VS Code](https://skillicons.dev/icons?i=js,ts,html,css,nodejs,py,vscode&theme=dark&perline=7)
+![Profile Views](https://komarev.com/ghpvc/?username=disbandedfeelings&style=flat-square&color=C7FF4F&label=PROFILE+VIEWS)
+[![Discord](https://img.shields.io/badge/1521890728094208122-C7FF4F?style=flat-square&logo=discord&logoColor=181C21&labelColor=181C21)](https://discord.com/users/YOUR_ID)
