@@ -1,4 +1,4 @@
-Open for commissions and collabs, so send me what you want built, your deadline and your budget.
+Open for commissions and collabs.
 
 ![Status](https://img.shields.io/badge/STATUS-AVAILABLE-A8A8A8?style=flat-square&labelColor=2B2B2B)
 ![Commissions](https://img.shields.io/badge/COMMISSIONS-OPEN-A8A8A8?style=flat-square&labelColor=2B2B2B)
