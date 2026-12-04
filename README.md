@@ -1,36 +1,46 @@
-<h1 align="center">ＬＩＭＩＴ</h1>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:27204A&amp;height=190&amp;text=LIMIT&amp;fontSize=92&amp;fontColor=F5F3FF&amp;fontAlignY=52"
+    alt="LIMIT"
+    width="100%"
+  />
+</p>
+
+<h1 align="center">Hey, I’m LIMIT.</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/9gMVPuOKoOxGpbxCm7/giphy.gif" height="200" alt="LIMIT's animated profile banner" />
+  I build for the web and write scripts for the repetitive stuff.
 </p>
 
 <p align="center">
-  <em>OPEN 4 CODING COMMISSIONS / COLLABORATIONS </em>
+  <strong>Open for coding commissions &amp; collaborations</strong>
 </p>
 
----
+## Work with me
 
-<h3 align="center">Tech stack</h3>
+- **Web projects** — Landing pages, interactive interfaces, and small web apps.
+- **Tools & automation** — Scripts and utilities that take repetitive work off your plate.
+- **Collaborations** — Have a rough idea or a repo in progress? I’m up for building together.
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="34" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="34" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="34" alt="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="34" alt="CSS3" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="34" alt="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="34" alt="VS Code" />
-</p>
+For commissions, send a short brief with what you want built, your timeline, and your budget. For collaborations, share the idea or repo and where you’d like me to jump in.
 
-<h3 align="center">On rotation</h3>
+<!-- Add your preferred contact link here, such as a Discord profile or an email link. -->
 
-<p align="center">
-  <a href="https://open.spotify.com/user/31ausbm57s35gosdm5lqi6sapfv4">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31ausbm57s35gosdm5lqi6sapfv4&amp;count=2" alt="LIMIT's recently played tracks on Spotify" />
-  </a>
-</p>
+## Toolkit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" height="24" alt="Discord" />&nbsp;
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=0x544852454154.0x544852454154" height="24" alt="Profile views" />
-</p>
+| Area | Tools |
+| --- | --- |
+| **Web** | JavaScript · TypeScript · HTML · CSS |
+| **Scripts & tooling** | Node.js · Python |
+| **Editor** | VS Code |
+
+## On rotation
+
+<a href="https://open.spotify.com/user/31ausbm57s35gosdm5lqi6sapfv4">
+  <img
+    src="https://spotify-recently-played-readme.vercel.app/api?user=31ausbm57s35gosdm5lqi6sapfv4&amp;count=2"
+    alt="LIMIT’s two most recently played tracks on Spotify"
+  />
+</a>
+
+[Find me on Spotify ↗](https://open.spotify.com/user/31ausbm57s35gosdm5lqi6sapfv4)
