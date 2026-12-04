@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <em>masyadong pogi para sa lupang kinatatayuan.</em>
+  <em>OPEN 4 CODING COMMISSIONS / COLLABORATIONS </em>
 </p>
 
 ---
@@ -25,12 +25,12 @@
 <h3 align="center">On rotation</h3>
 
 <p align="center">
-  <a href="https://open.spotify.com/user/31ctaiop3p6jv6wgtq7oijgvsiku">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31ctaiop3p6jv6wgtq7oijgvsiku&amp;count=2" alt="Recently played on Spotify" />
+  <a href="https://open.spotify.com/user/31ausbm57s35gosdm5lqi6sapfv4">
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31ausbm57s35gosdm5lqi6sapfv4&amp;count=2" alt="LIMIT's recently played tracks on Spotify" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" height="24" alt="Discord" />&nbsp;
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=dxontop.dxontop" height="24" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=0x544852454154.0x544852454154" height="24" alt="Profile views" />
 </p>
